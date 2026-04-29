@@ -1,4 +1,11 @@
 # QQ 农场多账号挂机 + Web 面板
+
+> 🔔 **本 Fork 说明**：原仓库 [XyhTender/qq-farm-automation-bot](https://github.com/XyhTender/qq-farm-automation-bot) 已归档（2026-04-29）。本 Fork 将持续维护，主要跟进 QQ 农场客户端版本号更新。
+>
+> **最新版本号：`1.10.0.14_20260429`** ✅ 已更新
+>
+> 如遇"客户端版本过低"问题，请使用本 Fork 或手动修改 `core/src/config/config.js` 中的版本号。
+
 - 基于 Node.js 的 QQ 农场自动化工具，支持多账号管理、Web 控制面板、实时日志与数据分析。
 - 更新优化日志详见update.log 感谢支持，喜欢的点一个star⭐吧！
 - 默认账号密码都是admin，端口3007，请部署登录后尽快修改密码！
